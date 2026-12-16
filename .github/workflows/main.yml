@@ -37,4 +37,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: BetterHitregGUI-1.8.9-jar
-          path: build/libs/*.jar[cite: 14]
+          path: build/libs/*.jar
