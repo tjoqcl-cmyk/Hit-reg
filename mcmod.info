@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "betterhitreggui",
+    "name": "BetterHitreg GUI",
+    "description": "Client-side 1.8.9 hit responsiveness mod with P-key configuration menu, toggle keybind, and HUD status.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["vansen"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
